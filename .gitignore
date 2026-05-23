@@ -1,0 +1,14 @@
+# Ignore original files directory (since they are now in root)
+files/
+
+# Ignore large backup zip files
+*.zip
+files.zip
+files/gt-spares-with-images.zip
+
+# Ignore local configuration and logs
+.env
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
